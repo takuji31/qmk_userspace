@@ -59,7 +59,7 @@ enum layer_number {
 #define HRM_T LSFT_T(KC_T)
 #define HRM_N RSFT_T(KC_N)
 #define HRM_E LGUI_T(KC_E)
-#define HRM_I LALT_T(KC_I)
+#define HRM_I RALT_T(KC_I)
 #define HRM_O RCTL_T(KC_O)
 
 // Home Row Mods - Windows (GACS)
@@ -126,13 +126,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     // macOS layers
     [_NAV] = LAYOUT(
         KC_1,    KC_2,    KC_3,    KC_4,    KC_5,                      KC_6,    KC_7,    KC_8,    KC_9,    KC_0,
-        KC_LCTL, KC_LALT, KC_LGUI, KC_LSFT, XXXXXXX,                   KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX,
+        KC_LCTL, KC_LALT, KC_LGUI, KC_LSFT, KC_RALT,                   KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX,
         M_UNDO,  M_CUT,   M_COPY,  M_PASTE, M_PSTM,                    KC_HOME, KC_PGDN, KC_PGUP, KC_END,  XXXXXXX,
                           _______, _______, _______, _______, _______, KC_BSPC, KC_ENT,  _______
     ),
     [_NUM] = LAYOUT(
         KC_LBRC, KC_7,    KC_8,    KC_9,    KC_RBRC,                   XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
-        KC_SCLN, KC_4,    KC_5,    KC_6,    KC_EQL,                    XXXXXXX, KC_RSFT, KC_LGUI, KC_LALT, KC_RCTL,
+        KC_SCLN, KC_4,    KC_5,    KC_6,    KC_EQL,                    XXXXXXX, KC_RSFT, KC_LGUI, KC_RALT, KC_RCTL,
         KC_GRV,  KC_1,    KC_2,    KC_3,    KC_BSLS,                   XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
                           KC_DOT,  KC_0,    _______, _______, _______, _______, _______, _______
     ),
@@ -144,7 +144,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     ),
     [_FN] = LAYOUT(
         KC_F1,   KC_F2,   KC_F3,   KC_F4,   KC_F5,                     XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
-        KC_F6,   KC_F7,   KC_F8,   KC_F9,   KC_F10,                    XXXXXXX, KC_RSFT, KC_LGUI, KC_LALT, KC_RCTL,
+        KC_F6,   KC_F7,   KC_F8,   KC_F9,   KC_F10,                    XXXXXXX, KC_RSFT, KC_LGUI, KC_RALT, KC_RCTL,
         KC_F11,  KC_F12,  XXXXXXX, XXXXXXX, XXXXXXX,                   XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
                           _______, KC_SPC,  KC_TAB,  _______, _______, _______, _______, _______
     ),
@@ -157,13 +157,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     // Windows layers
     [_WNAV] = LAYOUT(
         KC_1,    KC_2,    KC_3,    KC_4,    KC_5,                      KC_6,    KC_7,    KC_8,    KC_9,    KC_0,
-        KC_LGUI, KC_LALT, KC_LCTL, KC_LSFT, XXXXXXX,                   KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX,
+        KC_LGUI, KC_LALT, KC_LCTL, KC_LSFT, KC_RALT,                   KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX,
         W_UNDO,  W_CUT,   W_COPY,  W_PASTE, W_PSTM,                    KC_HOME, KC_PGDN, KC_PGUP, KC_END,  XXXXXXX,
                           _______, _______, _______, _______, _______, KC_BSPC, KC_ENT,  _______
     ),
     [_WNUM] = LAYOUT(
         KC_LBRC, KC_7,    KC_8,    KC_9,    KC_RBRC,                   XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
-        KC_SCLN, KC_4,    KC_5,    KC_6,    KC_EQL,                    XXXXXXX, KC_RSFT, KC_RCTL, KC_LALT, KC_RGUI,
+        KC_SCLN, KC_4,    KC_5,    KC_6,    KC_EQL,                    XXXXXXX, KC_RSFT, KC_RCTL, KC_RALT, KC_RGUI,
         KC_GRV,  KC_1,    KC_2,    KC_3,    KC_BSLS,                   XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
                           KC_DOT,  KC_0,    _______, _______, _______, _______, _______, _______
     ),
@@ -175,7 +175,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     ),
     [_WFN] = LAYOUT(
         KC_F1,   KC_F2,   KC_F3,   KC_F4,   KC_F5,                     XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
-        KC_F6,   KC_F7,   KC_F8,   KC_F9,   KC_F10,                    XXXXXXX, KC_RSFT, KC_RCTL, KC_LALT, KC_RGUI,
+        KC_F6,   KC_F7,   KC_F8,   KC_F9,   KC_F10,                    XXXXXXX, KC_RSFT, KC_RCTL, KC_RALT, KC_RGUI,
         KC_F11,  KC_F12,  XXXXXXX, XXXXXXX, XXXXXXX,                   XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
                           _______, KC_SPC,  KC_TAB,  _______, _______, _______, _______, _______
     ),
@@ -388,4 +388,12 @@ uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
         default:
             return TAPPING_TERM;
     }
+}
+
+uint16_t get_flow_tap_term(uint16_t keycode, keyrecord_t *record, uint16_t prev_keycode) {
+    // 文字の直後でも NAV レイヤーに入れるよう、スペースは Flow Tap の対象外にする（ほかの親指キーは既定で対象外）
+    if (keycode != NAV_SPC && keycode != WNAV_SPC && is_flow_tap_key(keycode) && is_flow_tap_key(prev_keycode)) {
+        return FLOW_TAP_TERM;
+    }
+    return 0;
 }
